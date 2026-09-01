@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 · GPT文字施工台</title>
+  <style>
+    *{box-sizing:border-box} body{margin:0;background:#f4f1ea;color:#252822;font-family:"Songti SC","STSong",serif;line-height:1.8} main{max-width:760px;margin:0 auto;padding:64px 24px 80px} .brand{color:#777b72;font-family:Georgia,serif;font-size:.78rem;letter-spacing:.24em} h1{font-size:2rem;font-weight:400;margin:.5rem 0 1.5rem} h2{font-size:1.08rem;margin-top:2rem} a{color:#44524a;text-underline-offset:3px} .note{color:#666b63} nav{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid #d9d5cc;display:flex;gap:1rem;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">GPT文字施工台 · 箐澜</div>
+    <h1>隐私政策</h1>
+    <p class="note">最后更新：2026 年 9 月</p>
+
+    <h2>我们处理什么数据</h2>
+    <p>GPT文字施工台只在用户明确操作时处理当前 Google 文档中被选中的正文及完成该次编辑所需的定位与恢复信息。Google Docs Editor Add-on 使用 <code>documents.currentonly</code> 访问当前文档，并使用 <code>script.container.ui</code> 显示菜单和侧栏。</p>
+
+    <h2>本地与用户级状态</h2>
+    <p>施工稿和安全恢复所需的状态可能保存在 Chrome 扩展的本地存储或 Apps Script 的用户级属性中，用于恢复当前工作、避免重复写入和保持操作一致性。产品当前不依赖开发者自建的远程正文数据库。</p>
+
+    <h2>与 ChatGPT 的交互</h2>
+    <p>Apps Script 不会自行把 Google Docs 正文发送到 OpenAI。只有当用户明确点击“送给 GPT”时，配套的本地 Chrome 扩展才会把施工上下文加入当前 ChatGPT 输入框；消息仍须由用户亲自检查并点击发送。</p>
+
+    <h2>Google Docs 写回</h2>
+    <p>施工期间 Google Docs 正本保持不动。只有用户明确确认“送还 Google 文档”后，当前施工稿才会写回对应位置。产品不会在后台自动修改文档正本。</p>
+
+    <h2>我们不做什么</h2>
+    <ul>
+      <li>不申请 Gmail、Google Calendar、Google Contacts 或整个 Google Drive 的访问权限。</li>
+      <li>不出售用户内容或个人数据。</li>
+      <li>不把未确认的 ChatGPT 输出自动写入 Google Docs。</li>
+      <li>不自动发送 ChatGPT 消息。</li>
+    </ul>
+
+    <h2>停止使用</h2>
+    <p>用户可以随时卸载 Google Docs Add-on 和配套 Chrome 扩展，并停止使用本工具。浏览器扩展被移除后，其本地扩展数据也可由浏览器清理。</p>
+
+    <h2>政策更新</h2>
+    <p>如果未来引入托管服务、账号系统、遥测或新的数据处理方式，本政策会在启用相关功能前更新。</p>
+
+    <nav>
+      <a href="/tools/gpt-writing-workbench/">返回产品页</a>
+      <a href="/tools/gpt-writing-workbench/support/">支持</a>
+      <a href="/tools/gpt-writing-workbench/terms/">服务条款</a>
+    </nav>
+  </main>
+</body>
+</html>
